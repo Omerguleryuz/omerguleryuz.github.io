@@ -9,11 +9,14 @@ button{background:#211b44;color:white;border:0;padding:11px 19px;border-radius:2
 article,.hero>div,.pair img{min-width:0}.cover{contain:size}.screens img{flex:none}footer a{overflow-wrap:anywhere}.art .ftd-icon{display:none;position:absolute;width:29%;left:-9%;bottom:-10%;border:6px solid white;transform:rotate(-16deg);border-radius:26%;background:white}@media(max-width:780px){.art .ftd-icon{border-width:4px}}.game-title{display:flex;align-items:center;gap:.36em;font-size:min(2.1rem,4vw)}.game-title img{width:1.32em;height:1.32em;border-radius:23%}@media(max-width:780px){.game-title{font-size:min(2.1rem,8vw)}}
 /* Full-width support panel and larger store badges. */
 .links{--badge:min(50px,11vw)}
-#contact{width:100%;margin:64px 0 0;padding:48px max(6%,calc((100% - 1160px)/2));background:#6243d4;color:#fff}
-#contact h2{font-size:clamp(1.65rem,2.5vw,2.15rem);letter-spacing:-.035em}
-#contact p,#contact a{color:#fff}
-#contact a:hover{color:#fff;opacity:.85}
-@media(max-width:780px){#contact{margin-top:48px;padding:36px 6%;gap:22px}}
+#contact{width:100%;margin:60px 0 0;padding:43px 0;background:#6243d4;color:#fff;font-size:1rem;line-height:1.6}
+#contact .contact-wrap{width:min(1160px,88%);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+#contact h2{font-size:2rem;font-weight:700;letter-spacing:-.055em;line-height:1.1;margin:0 0 10px}
+#contact p{font-size:1rem;color:#f4efff;margin:0}
+#contact .email{font-size:1rem;font-weight:700;color:#eee6ff;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+#contact .email:hover{color:#fff}
+@media(max-width:780px){#contact{padding:32px 0}#contact h2{font-size:1.7rem}}
+@media(max-width:540px){#contact{margin-top:40px}}
 @media(max-width:480px){.links{--badge:min(50px,12vw)}}
 
 /* Keep the store badges and privacy links aligned across the game cards. */
@@ -50,7 +53,7 @@ article,.hero>div,.pair img{min-width:0}.cover{contain:size}.screens img{flex:no
 <figure class="review-card"><div class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><h3 class="review-title">So Much Fun!</h3><blockquote><p>“The game turned out great. Thank you for your hard work; it’s a really fun game.”</p></blockquote><figcaption><strong>Elif G.</strong><span>Google Play · Mar 19, 2023</span><span class="translated">Translated from Turkish</span></figcaption></figure></div>
 <p class="review-note">Reviewer names are pseudonyms for privacy.</p>
 </section></main>
-<footer id="contact"><div style="max-width:620px"><h2>Support &amp; Contact</h2><p style="margin:14px 0 0">Have a question, suggestion or need help with a game?</p></div><a href="mailto:omerguleryuz99@gmail.com">omerguleryuz99@gmail.com</a></footer>
+<section id="contact"><div class="contact-wrap"><div><h2>Support &amp; Contact</h2><p>Have a question, suggestion or need help with a game?</p></div><a class="email" href="mailto:omerguleryuz99@gmail.com">omerguleryuz99@gmail.com</a></div></section>
 <dialog aria-labelledby="title"><h3 id="title">What changed?</h3><div class="pair"><img src="/games/assets/desk-one.webp" alt="First desk scene"><img src="/games/assets/desk-two.webp" alt="Second desk scene"></div><button id="reveal">Show answers</button><button id="close">Close</button></dialog>
 <script>
 const modal=document.querySelector('dialog'),pair=modal.querySelector('.pair'),reveal=document.querySelector('#reveal');
