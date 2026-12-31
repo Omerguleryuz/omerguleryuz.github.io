@@ -7,11 +7,13 @@
 
 .site-nav .site-links a.support-link{background:#6841dc;color:#fff;border:0;border-radius:25px;padding:10px 21px;transition:background .2s}.site-nav .site-links a.support-link:hover{background:#4d2eb4;color:#fff}@media(max-width:540px){.site-nav .site-links a.support-link{padding:8px 15px}}
 </style><style id="home-app-phones">
-.home-app-phones{position:absolute;inset:8% 14% 8% 12%;display:flex;align-items:center;justify-content:center;gap:clamp(4px,1vw,12px)}
-.home-phone{height:91%;max-width:32%;aspect-ratio:9/16;display:flex;align-items:center;justify-content:center;flex:0 1 auto;border:4px solid #1d2b49;border-radius:clamp(9px,1.2vw,16px);overflow:hidden;background:#1d2b49;box-shadow:0 8px 16px #23314a30}
-.home-phone img{width:100%;height:100%;object-fit:contain;display:block;border-radius:clamp(5px,.8vw,10px)}
+.home-app-phones{position:absolute;inset:7% 11% 8%;display:flex;align-items:center;justify-content:center;gap:clamp(4px,1vw,12px)}
+.home-phone{position:relative;height:91%;max-width:32%;aspect-ratio:9/16;display:flex;align-items:center;justify-content:center;flex:0 1 auto;border:2px solid #a9afb5;border-bottom-color:#626a73;border-right-color:#737a83;border-radius:clamp(12px,1.4vw,19px);padding:clamp(10px,1.05vw,13px) 4px 7px;overflow:hidden;background:#111720;box-shadow:inset 0 0 0 1px #393f46,0 9px 18px #23314a33}
+.home-phone img{width:100%;height:100%;object-fit:contain;display:block;border-radius:clamp(5px,.7vw,9px);background:#111720}
+.home-phone:before{content:"";position:absolute;top:4px;left:50%;width:19%;height:2px;transform:translateX(-50%);border-radius:9px;background:#777f89}
+.home-phone:after{content:"";position:absolute;top:3px;left:65%;width:4px;height:4px;border:1px solid #6d7580;border-radius:50%;background:#202938}
 .home-phone.gold{transform:rotate(-8deg) translate(6%,3%)}.home-phone.pro{height:100%;transform:translateY(-2%);z-index:2}.home-phone.counter{transform:rotate(8deg) translate(-6%,3%)}.apps .app-icons{z-index:3}
-@media(max-width:760px){.home-app-phones{inset:8% 14% 8% 12%}.home-phone{border-width:3px}}
+@media(max-width:760px){.home-phone{border-width:1.5px;padding:8px 3px 5px}.home-phone:before{top:3px;height:1.5px}.home-phone:after{top:2px;width:3px;height:3px}}
 </style></head>
 <body><header><nav class="site-nav" aria-label="Main navigation"><a class="site-brand" href="/"><span class="site-mark" aria-hidden="true"><b></b><b></b><b></b><b></b></span>Family Studio</a><div class="site-links"><a href="/" aria-current="page">Home</a><a href="/games/">Games</a><a href="/apps/">Apps</a><a class="support-link" href="/support/">Support</a></div></nav></header><main><section class="intro"><h1>Designed for <span>everyday life.</span></h1><p>Discover our mobile games and apps, created to entertain, challenge your mind and support meaningful daily moments.</p></section><section class="collections" aria-label="Explore our products">
 <a class="collection" href="/games/"><div class="visual"><img class="game-preview" src="/games/assets/hero.webp" alt="Find the Difference illustrated puzzle"><div class="app-icons"><img src="/games/assets/find-the-difference.webp" alt="Find the Difference"><img src="/games/assets/nonogram.webp" alt="Nonogram"></div></div><div class="content"><h2>Games</h2><p>Spot the differences, solve colorful logic puzzles and enjoy a little time for yourself.</p><span class="action">Explore Games</span></div></a>
