@@ -20,17 +20,17 @@ article,.hero>div,.pair img{min-width:0}.cover{contain:size}.screens img{flex:no
 .games > article{display:flex;flex-direction:column}.games > article > .links{margin-top:auto}
 
 /* Player testimonials: responsive cards, with store attribution and translation notes. */
-.reviews-section{background:#f2efff;border-radius:30px;padding:clamp(22px,3%,36px)}
+.reviews-section{position:relative;left:50%;transform:translateX(-50%);width:min(1480px,88vw);background:#f2efff;border-radius:30px;padding:clamp(22px,3vw,38px)}
 .reviews-section h2{margin:0 0 10px;letter-spacing:-.05em}
 .reviews-section .reviews-game{margin:0 0 26px;color:#534e6c;font-weight:700;font-size:1.04rem}
-.reviews-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:stretch}
+.reviews-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch}
 .review-card{display:flex;flex-direction:column;gap:8px;margin:0;padding:18px;border:1px solid #e7e1f4;background:#fff;border-radius:16px;min-width:0}
 .review-stars{color:#b87900;font-size:1.25rem;letter-spacing:2px;line-height:1.25}
 .review-title{font-size:1rem;line-height:1.4;letter-spacing:-.025em}
 .review-card blockquote{margin:0;flex:1}.review-card blockquote p{margin:0;font-size:.97rem;line-height:1.5}
-.review-card figcaption{display:flex;flex-direction:column;gap:2px;border-top:1px solid #ece8f4;padding-top:10px;margin-top:3px;font-size:.84rem;color:#534e6c}.review-card figcaption strong{font-size:1rem;color:#211b44}
+.review-card figcaption{display:flex;flex-direction:column;min-height:76px;gap:2px;border-top:1px solid #ece8f4;padding-top:10px;margin-top:3px;font-size:.84rem;color:#534e6c}.review-card figcaption strong{font-size:1rem;color:#211b44}
 .review-card .translated{font-size:.84rem;color:#615a74}
-@media(max-width:1020px){.reviews-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.reviews-grid{grid-template-columns:1fr;gap:12px}.reviews-section{border-radius:24px}}
+@media(max-width:1020px){.reviews-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.reviews-grid{grid-template-columns:1fr;gap:12px}.reviews-section{border-radius:24px}.review-card figcaption{min-height:0}}
 </style><link rel="canonical" href="https://omerguleryuz.github.io/games/"><style id="common-navigation">
 .site-nav{width:min(1160px,88%);margin:0 auto;min-height:88px;height:auto;padding:18px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:Arial,sans-serif}.site-nav .site-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#211b44;font-size:1.13rem;font-weight:800;letter-spacing:-.035em;white-space:nowrap}.site-mark{display:grid!important;grid-template-columns:12px 12px;grid-template-rows:12px 12px;gap:3px;transform:rotate(-9deg);flex:none}.site-mark b{display:block;border-radius:4px;background:#774aed}.site-mark b:nth-child(2){background:#ff8862;border-radius:50%}.site-mark b:nth-child(3){background:#ffbd32;border-radius:50%}.site-mark b:last-child{background:#26bba4}.site-nav .site-links{display:flex;gap:clamp(12px,3vw,34px);align-items:center;flex-wrap:wrap}.site-nav .site-links a{display:block!important;text-decoration:none;white-space:nowrap;color:#534e6c;font-size:.94rem;font-weight:700;padding:8px 0;border-bottom:2px solid transparent;line-height:1.4}.site-nav .site-links a:hover,.site-nav .site-links a[aria-current=page]{color:#6841dc;border-bottom-color:#6841dc}.site-nav a:focus-visible{outline:3px solid #bd8a2f;outline-offset:4px}@media(max-width:540px){.site-nav{gap:7px;min-height:0;padding:16px 0}.site-nav .site-brand{width:100%;font-size:1.1rem}.site-nav .site-links{gap:22px}.site-nav .site-links a{font-size:.92rem;padding:8px 0 5px}}
 </style></head>
@@ -42,8 +42,8 @@ article,.hero>div,.pair img{min-width:0}.cover{contain:size}.screens img{flex:no
 </section>
 <section class="reviews-section" id="reviews" aria-labelledby="reviews-heading">
 <h2 id="reviews-heading">What our players say</h2><p class="reviews-game">Find the Difference: Spot it!</p>
-<div class="reviews-grid"><figure class="review-card"><div class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><h3 class="review-title">Great Game</h3><blockquote><p>“The best spot the differences game I have ever played. Extremely user friendly and pleasant to play.”</p></blockquote><figcaption><strong>L.</strong><span>App Store · Aug 23, 2023</span></figcaption></figure>
-<figure class="review-card"><div class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><h3 class="review-title">Wonderful</h3><blockquote><p>“Great interface, this has become the pinnacle of spot- the- difference games. Well done!”</p></blockquote><figcaption><strong>K.</strong><span>App Store · Jul 6, 2025</span></figcaption></figure>
+<div class="reviews-grid"><figure class="review-card"><div class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote><p>“The best spot the differences game I have ever played. Extremely user friendly and pleasant to play.”</p></blockquote><figcaption><strong>L.</strong><span>App Store · Aug 23, 2023</span></figcaption></figure>
+<figure class="review-card"><div class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote><p>“Great interface, this has become the pinnacle of spot- the- difference games. Well done!”</p></blockquote><figcaption><strong>K.</strong><span>App Store · Jul 6, 2025</span></figcaption></figure>
 <figure class="review-card"><div class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote><p>“The game is good! Well made and very addictive.”</p></blockquote><figcaption><strong>Cléo G.</strong><span>Google Play · Jun 28, 2024</span><span class="translated">Translated from Portuguese</span></figcaption></figure>
 <figure class="review-card"><div class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote><p>“The game turned out great. Thank you for your hard work; it’s a really fun game.”</p></blockquote><figcaption><strong>Aynur G.</strong><span>Google Play · Mar 19, 2023</span><span class="translated">Translated from Turkish</span></figcaption></figure></div>
 </section></main>
